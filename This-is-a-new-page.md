@@ -9,3 +9,6 @@
     puts 'bar'
   end
 ```
+```python
+   print('Hello World!')
+```
